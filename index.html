@@ -514,7 +514,33 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-fr">
-                
+
+                <!-- ThreatLens (Featured Card) -->
+                <div class="group relative rounded-2xl overflow-hidden bg-surface border border-white/5 hover:border-white/10 transition-all duration-500 md:col-span-2 md:row-span-2 flex flex-col justify-end min-h-[350px]">
+                    <div class="absolute inset-0 overflow-hidden">
+                        <img src="./assets/img/threatlens.jpg" alt="ThreatLens" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+                    </div>
+
+                    <div class="p-6 md:p-8 relative z-10 w-full">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-xs font-semibold text-purple-300">Featured</span>
+                                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-textMuted">AI &bull; Cybersecurity</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <a href="https://github.com/yashdeep370/ThreatLens" target="_blank" rel="noopener" class="text-textMuted hover:text-white transition-colors" title="GitHub Repository">
+                                    <i class="fa-brands fa-github text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-semibold text-white mb-2">ThreatLens</h3>
+                        <p class="text-textMuted text-sm md:text-base leading-relaxed">
+                            AI-assisted threat detection for network flows and URLs. XGBoost (99.9% on CIC-IDS2017) plus anomaly detection, MITRE ATT&amp;CK mapping, a RAG security assistant, and a Chrome extension that rates every site you visit.
+                        </p>
+                    </div>
+                </div>
+
                 <!-- CloudGuard (Featured Card) -->
                 <div class="group relative rounded-2xl overflow-hidden bg-surface border border-white/5 hover:border-white/10 transition-all duration-500 md:col-span-2 md:row-span-2 flex flex-col justify-end min-h-[350px]">
                     <div class="absolute inset-0 overflow-hidden">
